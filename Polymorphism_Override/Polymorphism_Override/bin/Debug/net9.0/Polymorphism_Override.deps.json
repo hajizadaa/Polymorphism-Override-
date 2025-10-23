@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "Polymorphism_Override/1.0.0": {
+        "runtime": {
+          "Polymorphism_Override.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Polymorphism_Override/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
